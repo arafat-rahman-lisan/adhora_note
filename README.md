@@ -1,11 +1,16 @@
-# Sur & Parampara — Visual Lab V2
-Extract the ZIP and open `index.html` in Chrome/Edge. No installation, API or network is required for the notes, diagrams or quizzes. External reference links require internet.
+# Sur & Parampara — Essay Studio V3
 
-- `components.js`: reusable JavaScript visual labs: stage explorer, raga comparison and jati dots, SVG pitch paths, SVG-connected identity maps, concept recall, matching, unit comparison.
-- `data.js`: prior notes, source ledger, embedded original book scans, and practice questions.
-- `app.js`: navigation, MCQ, written practice, progress, and printing.
-- `style.css`: neutral glass UI, minimal semantic colors, responsive and print styles.
+Open `index.html` in Chrome/Edge. All application assets and selected scans are included; no installation or API needed. Internet is needed only for opening original Drive PDFs. The app is static and can be hosted on GitHub Pages. For an existing repository, copy the four website files from this folder to the repository root, replacing the older versions.
 
-To export a specific lesson, open it and click Save as PDF, then choose the browser's Save as PDF destination. Unit overview also offers Print full unit. Interactive diagrams have print-friendly summaries; the printed file is static.
+## Learning features
+- 30 topic pages (Units I, III, IV only), of which 23 have substantial or short book-grounded essays, 4 have limited verified passages, and 3 have no dedicated verified passage.
+- Separate 511-word Bada Khayal essay and Chhota Khayal essay.
+- Source-backed concept maps, an expandable Gwalior family diagram, interactive comparisons, animated schematic taan paths, active recall, written response practice and self-assessment.
+- Local browser draft, progress and theme storage.
+- Save individual essays as PDF; print all essays in a unit from the unit page. Original scans are viewable in the app, not included in the default essay printout.
 
-The revision preserves the previous study material and its source-status labels. The ten PDFs were retrieved in the previous version, but not read line by line. Only selected passages were verified; supplementary content remains labelled. Diagrams are original teaching illustrations derived from those notes, not exact notation or historical genealogies. Pitch graphs are schematic, not audio transcriptions or prescribed ragas. Unit II remains excluded. Progress is stored locally where supported by the browser.
+## Source coverage
+The factual notes paraphrase selected visually inspected passages of Harishchandra Shrivastava's Raga Parichaya Parts I and II. All ten supplied scans are listed but not reviewed in full. No external sources are used. Not all topics have enough verified evidence for 1–2 pages. Senia, Vishnupur and Imdadkhani remain pending; Delhi, Dagar, Lucknow and Rampur have shorter passages. The complete practical-raga list is not stated in the syllabus. Diagrams are original learning aids, not additional historical claims or exact notation. Before republishing source book scans publicly, check the copyright permissions.
+
+## Verification
+JavaScript syntax was checked. An inline version of the same app was exercised in Chromium across all 30 topic routes, concept steps, source scan dialogs, written-draft input, taan controls, Gwalior family interaction and mobile width. Bada Khayal printed to two A4 pages. The test environment blocks direct local-file/localhost navigation; deployed GitHub Pages was not tested. No browser runtime errors in the inline test.
