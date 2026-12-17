@@ -14,3 +14,7 @@ The factual notes paraphrase selected visually inspected passages of Harishchand
 
 ## Verification
 JavaScript syntax was checked. An inline version of the same app was exercised in Chromium across all 30 topic routes, concept steps, source scan dialogs, written-draft input, taan controls, Gwalior family interaction and mobile width. Bada Khayal printed to two A4 pages. The test environment blocks direct local-file/localhost navigation; deployed GitHub Pages was not tested. No browser runtime errors in the inline test.
+
+## Exam 2 and Exam 3
+- `index2.html`: Applied Theory — 18 lessons (existing content retained).
+- `index3.html`: Research Methodology in Music (Vocal) – I, B.P.A. Year IV Semester VII, 2026–27. Nine essays cover both units and all six syllabus bullets, with animated concept maps, ethics and integrity cases, problem builder, hypothetical hypothesis decision lab, literature matrix, Boolean search simulator, locally saved drafts and progress, and print/PDF support. Exam 3 uses the Exam 2 reading stylesheet plus its own color and lab layer. The examples are illustrative and not real research data. The source ledger distinguishes accessible prescribed reading from supplementary academic and official resources; all seven prescribed texts have not been read in full.
